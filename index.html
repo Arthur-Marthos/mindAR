@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0" />
+  <title>RA - MindAR + Three.js (A4 → 4m²)</title>
+
+  <!-- Three.js (build) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+  <!-- GLTFLoader (non-module) correspondente à versão do Three -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/examples/js/loaders/GLTFLoader.js"></script>
+  <!-- MindAR (image tracking) - UMD build -->
+  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.1.5/dist/mindar-image-three.prod.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- container onde o AR será colocado -->
+  <div id="ar-container"></div>
+
+  <!-- app.js deve ser carregado *depois* das libs acima -->
+  <script src="app.js"></script>
+</body>
+</html>

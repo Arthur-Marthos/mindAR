@@ -1,0 +1,15 @@
+/* style.css - visual básico */
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #000; /* caso a câmera não esteja ativa ainda */
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#ar-container {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  touch-action: none; /* melhora interação em mobile */
+}
